@@ -7521,15 +7521,15 @@ __metadata:
   linkType: hard
 
 "@metamask/name-controller@npm:^9.1.0":
-  version: 9.1.0
-  resolution: "@metamask/name-controller@npm:9.1.0"
+  version: 9.1.2
+  resolution: "@metamask/name-controller@npm:9.1.2"
   dependencies:
-    "@metamask/base-controller": "npm:^9.0.0"
-    "@metamask/controller-utils": "npm:^11.19.0"
-    "@metamask/messenger": "npm:^0.3.0"
+    "@metamask/base-controller": "npm:^9.1.0"
+    "@metamask/controller-utils": "npm:^12.0.0"
+    "@metamask/messenger": "npm:^1.2.0"
     "@metamask/utils": "npm:^11.9.0"
     async-mutex: "npm:^0.5.0"
-  checksum: 10/9820002f3340216cf7bc6566f74cd9de4ac40c80e4ee897d299172674cdb9337373449c5cea4ea3640c99621f908056cd03d38aebfb5325af95d846a616f1683
+  checksum: 10/ae3d322ec9daf4096e997fcaf275866f56290bb49397247a2286f4387a046d08d5fd02bd74a1ba8d9f922f2804fd11d894cd23d21750a56734f01742925103a7
   languageName: node
   linkType: hard
 
